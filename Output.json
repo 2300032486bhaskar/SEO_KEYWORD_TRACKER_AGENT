@@ -1,0 +1,29 @@
+{
+  "fields": [
+    {
+      "name": "keyword",
+      "type": "string",
+      "description": "The keyword being tracked."
+    },
+    {
+      "name": "previous_rank",
+      "type": "integer",
+      "description": "The previous ranking position for the keyword."
+    },
+    {
+      "name": "current_rank",
+      "type": "integer",
+      "description": "The current ranking position for the keyword."
+    },
+    {
+      "name": "change",
+      "type": "integer",
+      "description": "The difference between previous and current rank."
+    },
+    {
+      "name": "suggestion",
+      "type": "string",
+      "description": "AI-generated SEO improvement recommendation."
+    }
+  ]
+}

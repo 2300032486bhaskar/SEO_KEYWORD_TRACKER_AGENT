@@ -1,0 +1,14 @@
+{
+  "agent_name": "SEO Keyword Tracker Agent",
+  "description": "An AI-powered SEO agent that tracks keyword ranking changes and generates actionable, plain-language SEO improvement tips using Gemini AI.",
+  "programming_language": "Python",
+  "framework": "Flask",
+  "model_provider": "Google",
+  "model_name": "Gemini 1.5 Flash",
+  "agent_type": "NLP",
+  "environment": "Local",
+  "visibility": "Private",
+  "version": "1.0.0",
+  "author": "Your Team Name",
+  "license": "MIT"
+}

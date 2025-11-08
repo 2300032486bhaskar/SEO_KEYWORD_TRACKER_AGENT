@@ -1,0 +1,15 @@
+{
+  "fields": [
+    {
+      "name": "business_name",
+      "type": "string",
+      "description": "The name or topic of the business to analyze SEO keywords for."
+    },
+    {
+      "name": "keywords_csv",
+      "type": "file",
+      "format": ".csv",
+      "description": "Optional CSV file containing keyword, previous_rank, and current_rank."
+    }
+  ]
+}
